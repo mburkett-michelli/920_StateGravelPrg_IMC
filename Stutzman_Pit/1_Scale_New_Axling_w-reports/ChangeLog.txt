@@ -1,0 +1,3 @@
+Version 200326 - Added ability to track multiple pits from a single indicator.  The main report now totals by Pit / Project / Product instead of Project / Product.
+               - Added support for output of total weight to serial output 4
+               - Added Project and Product totals to the bottom of tickets.
